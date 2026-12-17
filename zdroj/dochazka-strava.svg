@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs><linearGradient id="g-dochazka-strava" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d04f4f"/><stop offset="1" stop-color="#C62828"/></linearGradient></defs>
+  <rect width="512" height="512" fill="url(#g-dochazka-strava)"/>
+    <circle cx="214" cy="190" r="56" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M110 390c0-62 46-108 104-108 26 0 50 9 68 25" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M300 340l36 36 70-80" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
