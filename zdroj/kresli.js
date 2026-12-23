@@ -101,7 +101,13 @@ const IKONY = {
   // Newsletter: obálka
   'newsletter': ['#C2185B', `
     <rect x="112" y="156" width="288" height="204" rx="28" ${T}/>
-    <path d="M124 176l132 104 132-104" ${T}/>`]
+    <path d="M124 176l132 104 132-104" ${T}/>`],
+  // Fotky: fotoaparát, v objektivu hlava a ramena
+  'fotky': ['#8E3B74', `
+    <path d="M142 172h52l26-40h72l26 40h52a32 32 0 0 1 32 32v144a32 32 0 0 1-32 32H142a32 32 0 0 1-32-32V204a32 32 0 0 1 32-32z" ${T}/>
+    <circle cx="256" cy="272" r="74" ${T}/>
+    <circle cx="256" cy="252" r="21" ${V}/>
+    <path d="M214 312c4-22 21-34 42-34s38 12 42 34a58 58 0 0 1-84 0z" ${V}/>`]
 };
 
 fs.mkdirSync(VYSTUP, { recursive: true });
